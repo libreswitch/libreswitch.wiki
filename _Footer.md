@@ -1,0 +1,1 @@
+[Gitter](https://gitter.im/libreswitch/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link) | [Docs](https//docs.libreswitch.org) | [Developers Mailing Lists](https://libreswitch.org/mailman/listinfo/ls-dev)
